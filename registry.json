@@ -1,0 +1,42 @@
+{
+  "$schema": "Mali UI Registry — root catalog for humans and AI agents",
+  "based-on": "Mali-Cowork src/pages/settings/ui.tsx, extracted verbatim on 02/11/2026",
+  "install": "bun run scripts/install.mjs <component...> --target <project> [--force]",
+  "lists": "_manifest.json",
+  "support": {
+    "theme": "support/theme/tokens.css",
+    "lib": "support/lib/cn.ts",
+    "shadcn": "support/components/ui/{button,input}.tsx"
+  },
+  "components": [
+    { "name": "section-header",   "desc": "Tab title row (same as PageHeader, no sub-page)" },
+    { "name": "group-label",      "desc": "Alias for SectionLabel" },
+    { "name": "settings-section", "desc": "Flex column container (gap-4)" },
+    { "name": "empty-state",      "desc": "Dashed placeholder box: icon + title + description + action" },
+    { "name": "icon-tile",        "desc": "Small muted square framing an icon" },
+    { "name": "status-pill",      "desc": "Status chip: success/warning/danger/neutral/pending (pending pulses)" },
+    { "name": "notice",           "desc": "Inline info/warning/danger notice with dismiss" },
+    { "name": "copy-command",     "desc": "Command box with copy-to-clipboard" },
+    { "name": "secret-input",     "desc": "Password-style input with eye toggle" },
+    { "name": "field",            "desc": "Label + control + hint/error wrapper" },
+    { "name": "key-value-editor", "desc": "Editable name→value rows (+KeyValueRow, toRows, toRecord)" },
+    { "name": "settings-group",   "desc": "Titled settings section; wide/danger variants" },
+    { "name": "settings-page",    "desc": "Page wrapper ([&>header]:pb-7)" },
+    { "name": "setting-row",      "desc": "One setting: label left, control right" },
+    { "name": "segmented",        "desc": "Hand-built radiogroup segmented control" },
+    { "name": "steps",            "desc": "Numbered 3-column how-it-works steps" },
+    { "name": "step",             "desc": "Setup step with numbered rail" },
+    { "name": "help-hint",        "desc": "'?' hover/tap tooltip card" },
+    { "name": "page-header",      "desc": "Title row with icon/media/actions/Back" },
+    { "name": "section-label",    "desc": "Small UPPERCASE label + action slot" },
+    { "name": "pills",            "desc": "Filter pill tablist; solid variant" },
+    { "name": "search-field",     "desc": "Search input with busy icon, Escape-to-clear" },
+    { "name": "tile-grid",        "desc": "1→2→3 column tile grid" },
+    { "name": "tile-badge",       "desc": "NEW/free/muted tag" },
+    { "name": "tile-button",      "desc": "Small square tile corner button" },
+    { "name": "tile",             "desc": "Integrations tile with radio/selected/busy overlay" },
+    { "name": "dot",              "desc": "Status dot + label" },
+    { "name": "flat-rows",        "desc": "Box-less hairline-separated rows" },
+    { "name": "page-enter",       "desc": "Sub-page slide-in wrapper (motion/react)" }
+  ]
+}

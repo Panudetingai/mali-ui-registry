@@ -1,0 +1,176 @@
+[
+  {
+    "name": "section-header",
+    "file": "components/section-header/section-header.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": ["../page-header/page-header"] },
+    "description": "A tab's title row: the same as PageHeader, for pages without a sub-page."
+  },
+  {
+    "name": "group-label",
+    "file": "components/group-label/group-label.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": ["../section-label/section-label"] },
+    "description": "Alias for SectionLabel: a small uppercase label over a group."
+  },
+  {
+    "name": "settings-section",
+    "file": "components/settings-section/settings-section.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Simple flex column container (gap-4) for stacking settings content."
+  },
+  {
+    "name": "empty-state",
+    "file": "components/empty-state/empty-state.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Dashed placeholder box with icon, title, description and optional action."
+  },
+  {
+    "name": "icon-tile",
+    "file": "components/icon-tile/icon-tile.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Small muted square that frames an icon at tile size."
+  },
+  {
+    "name": "status-pill",
+    "file": "components/status-pill/status-pill.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Rounded status chip with success/warning/danger/neutral/pending tones; pending pulses."
+  },
+  {
+    "name": "notice",
+    "file": "components/notice/notice.tsx",
+    "deps": { "npm": ["react", "lucide-react"], "shadcn": ["button"], "internal": [] },
+    "description": "Inline info/warning/danger notice with icon, optional action and dismiss button."
+  },
+  {
+    "name": "copy-command",
+    "file": "components/copy-command/copy-command.tsx",
+    "deps": { "npm": ["react", "lucide-react"], "shadcn": ["button"], "internal": [] },
+    "description": "One-line command box with a copy-to-clipboard button that flips to a check."
+  },
+  {
+    "name": "secret-input",
+    "file": "components/secret-input/secret-input.tsx",
+    "deps": { "npm": ["react", "lucide-react"], "shadcn": ["input"], "internal": [] },
+    "description": "Password-style input with a show/hide (eye) toggle."
+  },
+  {
+    "name": "field",
+    "file": "components/field/field.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Form field wrapper: label, control slot, hint or error below, optional-marking."
+  },
+  {
+    "name": "key-value-editor",
+    "file": "components/key-value-editor/key-value-editor.tsx",
+    "deps": { "npm": ["react", "lucide-react"], "shadcn": ["button", "input"], "internal": ["../secret-input/secret-input"] },
+    "description": "Editable list of name→value pairs (env vars, headers); also exports KeyValueRow, toRows, toRecord."
+  },
+  {
+    "name": "settings-group",
+    "file": "components/settings-group/settings-group.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Titled settings section: left column on wide windows, hairline between sections, no boxes; wide/danger variants."
+  },
+  {
+    "name": "settings-page",
+    "file": "components/settings-page/settings-page.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Page wrapper: its header, then sections ([&>header]:pb-7)."
+  },
+  {
+    "name": "setting-row",
+    "file": "components/setting-row/setting-row.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "One setting: label/description (with optional icon) on the left, control on the right."
+  },
+  {
+    "name": "segmented",
+    "file": "components/segmented/segmented.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Small segmented control (Light | Dark) as a radiogroup with pressed active segment."
+  },
+  {
+    "name": "steps",
+    "file": "components/steps/steps.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Numbered 1→3 column how-it-works steps."
+  },
+  {
+    "name": "help-hint",
+    "file": "components/help-hint/help-hint.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Little '?' button showing a plain-language tooltip card on hover or tap."
+  },
+  {
+    "name": "page-header",
+    "file": "components/page-header/page-header.tsx",
+    "deps": { "npm": ["react", "lucide-react"], "shadcn": [], "internal": [] },
+    "description": "Page/sub-page title row with icon or media, description, actions and a Back button."
+  },
+  {
+    "name": "section-label",
+    "file": "components/section-label/section-label.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Small UPPERCASE section label with an optional action slot."
+  },
+  {
+    "name": "pills",
+    "file": "components/pills/pills.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Rounded filter pill tablist with optional counts; solid variant renders square chips; uses .scroll-hidden from tokens.css."
+  },
+  {
+    "name": "search-field",
+    "file": "components/search-field/search-field.tsx",
+    "deps": { "npm": ["lucide-react"], "shadcn": ["input"], "internal": [] },
+    "description": "Bordered search input with search/busy icon and Escape-to-clear."
+  },
+  {
+    "name": "tile-grid",
+    "file": "components/tile-grid/tile-grid.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "1→2→3 column grid for tiles."
+  },
+  {
+    "name": "tile-badge",
+    "file": "components/tile-badge/tile-badge.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Small NEW/free/muted tag for tile names."
+  },
+  {
+    "name": "tile-button",
+    "file": "components/tile-button/tile-button.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Small square corner button for tiles; active fills dark."
+  },
+  {
+    "name": "tile",
+    "file": "components/tile/tile.tsx",
+    "deps": { "npm": ["react", "lucide-react"], "shadcn": [], "internal": [] },
+    "description": "Integrations tile: logo, corner action, title + badge, two-line description, meta line; optional radio/selected/busy states."
+  },
+  {
+    "name": "dot",
+    "file": "components/dot/dot.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Status dot and its words, for a tile's bottom line."
+  },
+  {
+    "name": "flat-rows",
+    "file": "components/flat-rows/flat-rows.tsx",
+    "deps": { "npm": ["react"], "shadcn": [], "internal": [] },
+    "description": "Box-less rows separated by hairlines (divide-y border-y)."
+  },
+  {
+    "name": "step",
+    "file": "components/step/step.tsx",
+    "deps": { "npm": ["react", "lucide-react"], "shadcn": [], "internal": [] },
+    "description": "Setup-page step: numbered rail on the left (check when done), work on the right."
+  },
+  {
+    "name": "page-enter",
+    "file": "components/page-enter/page-enter.tsx",
+    "deps": { "npm": ["react", "motion/react"], "shadcn": [], "internal": [] },
+    "description": "Sub-page slide-in animation wrapper (opacity + x-shift)."
+  }
+]
