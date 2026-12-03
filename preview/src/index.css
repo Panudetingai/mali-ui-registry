@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "./mali-tokens.css";
+
+@theme inline {
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  @apply min-h-dvh bg-background font-sans text-foreground antialiased;
+}
+
+#root {
+  @apply min-h-dvh;
+}

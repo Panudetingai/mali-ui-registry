@@ -2,6 +2,18 @@
 
 **29 installable React components** from the [Mali-Cowork](https://github.com/Panudetingai/Mali-Cowork) house UI kit (`src/pages/settings/ui.tsx`). Each lives in its own folder; copy only what you need and customize the files in your app.
 
+## Live preview (humans & AI)
+
+- **Site:** [ui.pndluke.com](https://ui.pndluke.com/) (fallback: [mali-ui-preview.pages.dev](https://mali-ui-preview.pages.dev/))
+- **Catalog JSON:** [/registry.json](https://ui.pndluke.com/registry.json) · [/manifest.json](https://ui.pndluke.com/manifest.json) · [/llms.txt](https://ui.pndluke.com/llms.txt)
+- **Per component:** `https://ui.pndluke.com/c/<name>` (e.g. [empty-state](https://ui.pndluke.com/c/empty-state))
+
+Build & deploy locally from `preview/`:
+
+```sh
+cd preview && bun install && bun run deploy
+```
+
 ## Requirements (target project)
 
 - React 19, Tailwind CSS v4 (CSS-first), path alias `@/` → `src/`

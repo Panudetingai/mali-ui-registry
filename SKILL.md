@@ -13,6 +13,11 @@ metadata:
 
 29 standalone React components, split one-per-file from the real Mali-Cowork settings kit (`@/pages/settings/ui`). Code is VERBATIM — the same code that renders Mali-Cowork's UI. Files may be customized after install; they are yours.
 
+## Live preview
+- **Gallery:** https://ui.pndluke.com/ (fallback https://mali-ui-preview.pages.dev/)
+- **Per component:** https://ui.pndluke.com/c/{name}
+- **Agent entry:** https://ui.pndluke.com/llms.txt · https://ui.pndluke.com/registry.json · https://ui.pndluke.com/manifest.json
+
 ## Where things live
 - `registry.json` — human/AI-readable catalog (name + one-line description).
 - `components/_manifest.json` — machine manifest: file, deps (npm / shadcn / internal), description.

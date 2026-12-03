@@ -1,0 +1,20 @@
+# Mali UI Registry — Live Preview
+
+> Public component gallery and machine-readable catalog for Mali-Cowork UI kit.
+
+Home: https://ui.pndluke.com/
+GitHub: https://github.com/Panudetingai/mali-ui-registry
+
+## For AI agents
+
+1. Fetch the catalog: https://ui.pndluke.com/registry.json
+2. Machine manifest (deps): https://ui.pndluke.com/manifest.json
+3. Per-component live preview: https://ui.pndluke.com/c/{component-name}
+4. Install workflow: `bun run scripts/install.mjs <name> --target <project>` (see SKILL.md in repo)
+5. Design rules and decision flow: https://github.com/Panudetingai/mali-ui-registry/blob/main/SKILL.md
+
+Component names (29):
+section-header, group-label, settings-section, empty-state, icon-tile, status-pill, notice,
+copy-command, secret-input, field, key-value-editor, settings-group, settings-page, setting-row,
+segmented, steps, help-hint, page-header, section-label, pills, search-field, tile-grid,
+tile-badge, tile-button, tile, dot, flat-rows, step, page-enter
